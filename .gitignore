@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+python_worker/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# WhatsApp session (contains auth tokens)
+session_auth/
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+
+# Binaries / third-party runtimes
+ffmpeg/
+
+# Temp / generated media
+temp/
+*.wav
+*.ogg
+*.mp3
+*.mp4
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
