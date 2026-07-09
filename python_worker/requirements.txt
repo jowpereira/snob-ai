@@ -1,0 +1,5 @@
+praat-parselmouth>=0.4.3
+numpy>=1.20.0
+pytest>=7.0.0
+kokoro>=0.1.0
+soundfile>=0.12.0

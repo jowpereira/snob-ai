@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snob AI - Dashboard Administrativo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow-container">
+    <div class="glow-spot purple"></div>
+    <div class="glow-spot green"></div>
+  </div>
+
+  <header>
+    <div class="logo-area">
+      <span class="logo-icon">🧐</span>
+      <h1>Snob AI <span class="badge">Tutor Admin</span></h1>
+    </div>
+    <div class="status-indicator" id="header-status">
+      <span class="dot"></span>
+      <span class="status-text">Disconnected</span>
+    </div>
+  </header>
+
+  <main class="dashboard-grid">
+    <!-- Bloco 1: Conexão WhatsApp -->
+    <section class="card connection-card" id="connection-section">
+      <h2>Conexão WhatsApp</h2>
+      <p class="description">Conecte o seu tutor esnobe escaneando o QR Code abaixo pelo WhatsApp do aparelho de testes.</p>
+      
+      <div class="qr-container">
+        <div id="qr-loading" class="spinner"></div>
+        <img id="qr-image" src="" alt="WhatsApp QR Code" class="hidden">
+        <div id="connection-success" class="hidden">
+          <div class="success-icon">🚀</div>
+          <h3>Bot Conectado!</h3>
+          <p>O Snob AI está online e vigiando a gramática dos seus alunos.</p>
+        </div>
+      </div>
+      
+      <div class="status-footer">
+        <div class="status-info">
+          <span>Status Atual:</span>
+          <strong id="status-label" class="status-disconnected">DISCONNECTED</strong>
+        </div>
+        <div class="action-buttons">
+          <button id="btn-disconnect" class="btn-disconnect hidden">Desconectar</button>
+          <button id="btn-reset-db" class="btn-reset">Zerar Tudo</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloco 2: Lista de Alunos e Histórico -->
+    <section class="card students-card">
+      <h2>Alunos Cadastrados</h2>
+      <p class="description">Clique em um aluno para inspecionar o histórico de erros frequentes e mensagens no banco.</p>
+      
+      <div class="table-wrapper">
+        <table id="students-table">
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>WhatsApp</th>
+              <th>Nível CEFR</th>
+              <th>Sotaque</th>
+              <th>Criado Em</th>
+            </tr>
+          </thead>
+          <tbody id="students-list">
+            <!-- Populado via Javascript -->
+            <tr>
+              <td colspan="5" class="empty-state">Nenhum aluno cadastrado no momento.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Bloco 3: Inspecionar Aluno Selecionado -->
+    <section class="card detail-card hidden" id="detail-section">
+      <div class="detail-header">
+        <h2 id="detail-user-name">Detalhes do Aluno</h2>
+        <button class="btn-close" id="btn-close-details">✕</button>
+      </div>
+
+      <!-- Painel de Direcionamento Pedagógico -->
+      <div class="pedagogical-overview">
+        <div class="overview-row">
+          <div class="overview-item">
+            <span>Pilar Mais Falho:</span>
+            <span id="weakest-pillar-badge" class="badge-pillar">Nenhum</span>
+          </div>
+          <div class="overview-item">
+            <span>Ciclo de Avaliação:</span>
+            <span id="eval-progress-label" class="progress-txt">0/15 msgs</span>
+          </div>
+        </div>
+        <div class="study-plan-box">
+          <h4>📋 Direcionamento de Estudos / Plano</h4>
+          <p id="study-plan-text">Nenhum direcionamento de estudos gerado ainda. Complete ciclos de 15 mensagens em conversação para obter avaliações automáticas.</p>
+        </div>
+      </div>
+      
+      <div class="detail-tabs">
+        <button class="tab-btn active" data-tab="errors">Erros Recorrentes</button>
+        <button class="tab-btn" data-tab="messages">Histórico de Mensagens</button>
+      </div>
+
+      <div class="tab-content active" id="tab-errors">
+        <div class="errors-list" id="user-errors-container">
+          <!-- Populado via Javascript -->
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-messages">
+        <div class="chat-history" id="user-chat-container">
+          <!-- Populado via Javascript -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Snob AI. Todos os direitos reservados. Feito com sarcasmo e alta performance.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

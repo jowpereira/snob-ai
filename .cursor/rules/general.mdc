@@ -1,0 +1,20 @@
+---
+description: "General guidelines for architecture, coding standards, and performance in the Snob AI project."
+globs: "**/*.{ts,js,py,sql,json}"
+alwaysApply: true
+---
+
+# Global Repository Rules - Snob AI
+
+These rules are enforced across all files and directories in the project.
+
+## 🛑 Strict Rules
+
+1. **Max File Size Limit (300 Lines):** No single source code file may exceed **300 lines**. Refactor immediately if a file is growing larger.
+2. **Object-Oriented Programming (OOP):** Always write OOP code using classes, encapsulation, inheritance, and interfaces.
+3. **Generic & Reusable Modules:** Prioritize modularity and design patterns (Adapter, Factory, Singleton).
+4. **Performance Prioritization:** Minimize latency, optimize database queries, implement audio caching, and leverage non-blocking async loops.
+
+## 🛠️ Language Guidelines
+- **TypeScript:** Strict type checks, interface contracts, and standard OOP patterns.
+- **Python:** Strict type hints, classes, and PEP 8 formatting.

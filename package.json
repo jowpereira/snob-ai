@@ -1,0 +1,32 @@
+{
+  "name": "snob-ai",
+  "version": "1.0.0",
+  "description": "Tutor de inglês sarcástico integrado ao WhatsApp",
+  "main": "simulate_pipeline.ts",
+  "scripts": {
+    "dev": "ts-node simulate_pipeline.ts",
+    "dev-zap": "ts-node src/index.ts",
+    "web": "ts-node src/server.ts",
+    "test-real": "ts-node test_backend.ts",
+    "build": "tsc",
+    "start": "node dist/simulate_pipeline.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc13",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pino": "^8.19.0",
+    "qrcode": "^1.5.3",
+    "qrcode-terminal": "^0.12.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/qrcode-terminal": "^0.12.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
